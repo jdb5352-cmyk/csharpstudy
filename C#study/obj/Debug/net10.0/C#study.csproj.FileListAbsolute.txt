@@ -1,0 +1,14 @@
+D:\study\C#study\C#study\bin\Debug\net10.0\C#study.exe
+D:\study\C#study\C#study\bin\Debug\net10.0\C#study.deps.json
+D:\study\C#study\C#study\bin\Debug\net10.0\C#study.runtimeconfig.json
+D:\study\C#study\C#study\bin\Debug\net10.0\C#study.dll
+D:\study\C#study\C#study\bin\Debug\net10.0\C#study.pdb
+D:\study\C#study\C#study\obj\Debug\net10.0\C#study.GeneratedMSBuildEditorConfig.editorconfig
+D:\study\C#study\C#study\obj\Debug\net10.0\C#study.AssemblyInfoInputs.cache
+D:\study\C#study\C#study\obj\Debug\net10.0\C#study.AssemblyInfo.cs
+D:\study\C#study\C#study\obj\Debug\net10.0\C#study.csproj.CoreCompileInputs.cache
+D:\study\C#study\C#study\obj\Debug\net10.0\C#study.dll
+D:\study\C#study\C#study\obj\Debug\net10.0\refint\C#study.dll
+D:\study\C#study\C#study\obj\Debug\net10.0\C#study.pdb
+D:\study\C#study\C#study\obj\Debug\net10.0\C#study.genruntimeconfig.cache
+D:\study\C#study\C#study\obj\Debug\net10.0\ref\C#study.dll

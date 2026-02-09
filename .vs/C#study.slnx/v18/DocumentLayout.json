@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\study\\C#study\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED5092C2-FB58-4021-ABF3-763932FD53D7}|C#study\\C#study.csproj|d:\\study\\c#study\\c#study\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED5092C2-FB58-4021-ABF3-763932FD53D7}|C#study\\C#study.csproj|solutionrelative:c#study\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\study\\C#study\\C#study\\Program.cs",
+              "RelativeDocumentMoniker": "C#study\\Program.cs",
+              "ToolTip": "D:\\study\\C#study\\C#study\\Program.cs",
+              "RelativeToolTip": "C#study\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAwC0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T02:37:53.258Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
